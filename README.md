@@ -2,12 +2,12 @@
 
   <!-- Animated Header Banner -->
   <a href="https://github.com/AmanTrainsAi">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:030712,30:0f172a,70:0284c7,100:10b981&height=220&section=header&text=Aman%20Sharma&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20ECE%20(AI%20%26%20IoT)%20%7C%20MRIIRS%20%7C%20SGPA%3A%209.15&descAlignY=62&descAlign=50&animation=fadeIn" width="100%" alt="Aman Sharma Header" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:030712,30:0f172a,70:0284c7,100:10b981&height=220&section=header&text=Aman%20Sharma&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20ECE%20(AI%20%26%20IoT)%20%7C%20MRIIRS%20%7C%20SGPA%3A%209.15&descAlignY=62&descAlign=50&animation=fadeIn" width="100%" alt="" />
   </a>
 
   <!-- Animated Typing Headline -->
   <a href="#about-me">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=620&lines=👋+Hello+World%2C+I'm+Aman+Sharma;⚡+B.Tech+ECE+(AI+%26+IoT)+Scholar+%40+MRIIRS;🎯+Maintaining+a+9.15+SGPA+in+2nd+Semester;🧠+Fusing+Artificial+Intelligence+with+IoT+Edge+Hardware;🚀+Exploring+TinyML%2C+PyTorch+%26+Connected+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=620&lines=👋+Hello+World%2C+I'm+Aman+Sharma;⚡+B.Tech+ECE+(AI+%26+IoT)+Scholar+%40+MRIIRS;🎯+Maintaining+a+9.15+SGPA+in+2nd+Semester;🧠+Fusing+Artificial+Intelligence+with+IoT+Edge+Hardware;🚀+Exploring+TinyML%2C+PyTorch+%26+Connected+Systems" alt="" />
   </a>
 
   <br/><br/>
@@ -222,6 +222,6 @@ Exploring closed-loop feedback control systems with sensor fusion (IMU, Ultrason
   <br/><br/>
   
   <!-- Subtle Wave Footer -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0284c7,50:10b981,100:030712&height=90&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0284c7,50:10b981,100:030712&height=90&section=footer" width="100%" alt="" />
 
 </div>
